@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">FIT2081_NguTrienLuan34347860_A1</string>
+    <string name="title_activity_login_screen">LoginScreen</string>
+    <string name="title_activity_dashboard">Dashboard</string>
+    <string name="title_activity_questionaire">Questionaire</string>
+    <string name="title_activity_insight">Insight</string>
+    <string name="title_activity_setting">Setting</string>
+    <string name="title_activity_aicoach">AICoach</string>
+    <string name="title_activity_sign_up_screen">SignUpScreen</string>
+
+    <string name="prompt_placeholder">Generate a short encouraging message to help someone improve their fruit intake.</string>
+    <string name="results_placeholder">Results will appear here...</string>
+    <string name="app_title">NutriCoach AI Assistant</string>
+    <string name="label_prompt">Prompt</string>
+    <string name="action_go">Motivation Messages (AI)</string>
+    <string name="title_activity_clinical_screen">ClinicalScreen</string>
+</resources>
